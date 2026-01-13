@@ -20,7 +20,7 @@ var rootCmd = &cobra.Command{
 }
 
 func init() {
-	// Initialize with defaults
+	// Initialize with default configuration
 	i.Cfg = i.DefaultConfig()
 
 	// Connection flags
