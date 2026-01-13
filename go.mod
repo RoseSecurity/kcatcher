@@ -5,9 +5,11 @@ go 1.25.5
 require (
 	github.com/arsham/figurine v1.3.0
 	github.com/jwalton/go-supportscolor v1.2.0
+	github.com/mattn/go-sqlite3 v1.14.22
 	github.com/spf13/cobra v1.10.2
 	github.com/twmb/franz-go v1.20.5
 	github.com/twmb/franz-go/pkg/kadm v1.17.1
+	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (

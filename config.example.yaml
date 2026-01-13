@@ -1,0 +1,56 @@
+# Kcatcher Enterprise Configuration Example
+# This configuration enables all enterprise features including
+# logging, audit trails, metrics, storage, and compliance reporting
+# for HIPAA and OSHA regulatory requirements.
+
+# Logging Configuration
+logging:
+  level: INFO  # DEBUG, INFO, WARN, ERROR, FATAL
+  backends:
+    - stdout
+    - file
+  file: ./logs/kcatcher.log
+  max_size: 104857600  # 100MB
+  max_files: 5
+
+# Audit Configuration
+# Audit trails are essential for regulatory compliance
+audit:
+  enabled: true
+  database: ./data/audit.db
+
+# Storage Configuration
+# Report persistence for historical analysis
+storage:
+  database: ./data/reports.db
+
+# API Server Configuration
+api:
+  enabled: false
+  address: 0.0.0.0
+  port: 8080
+
+# Metrics Configuration
+metrics:
+  enabled: true
+  path: /metrics
+
+# Compliance Configuration
+# HIPAA and OSHA compliance reporting
+compliance:
+  frameworks:
+    - HIPAA
+    - OSHA
+
+# Plugin Configuration
+plugins:
+  enabled: false
+  paths: []
+  config: {}
+
+# Rate Limiting Configuration
+rate_limit:
+  enabled: true
+  requests_per: 100
+  window: 60s
+
